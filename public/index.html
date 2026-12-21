@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Delve</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="zone-0">
+<div class="cave-bg" aria-hidden="true">
+  <div class="stalactites"></div>
+  <div class="dust"></div>
+  <div class="stalagmites"></div>
+</div>
+
+<!-- START -->
+<main id="screen-start" class="screen active">
+  <header class="title">
+    <div class="title-sub">How deep can your knowledge take you?</div>
+    <h1>DEEP DELVE</h1>
+    <p class="tagline">Every right answer takes you deeper. Every mistake snuffs out a torch.</p>
+  </header>
+
+  <section class="panel start-panel">
+    <label for="name">What's your name, explorer?</label>
+    <input id="name" maxlength="24" placeholder="Your name" autocomplete="off">
+    <div class="modes">
+      <button id="btn-solo" class="btn primary mode-btn" type="button"><b>⛏ Solo descent</b><span>Go as deep as you can. Endless.</span></button>
+      <button id="btn-showdown" class="btn mode-btn" type="button"><b>⚔ Showdown</b><span>2 to 5 players, same questions, rarest answer wins.</span></button>
+    </div>
+    <div id="sd-options" class="sd-options">
+      <div class="row">
+        <select id="sd-rounds" aria-label="Rounds">
+          <option value="5">5 rounds</option>
+          <option value="8" selected>8 rounds</option>
+          <option value="10">10 rounds</option>
+        </select>
+        <button id="btn-create" class="btn primary" type="button">Create showdown</button>
+      </div>
+      <div class="or">or join a friend</div>
+      <div class="row">
+        <input id="join-code" maxlength="4" placeholder="CODE" autocomplete="off">
+        <button id="btn-join" class="btn" type="button">Join</button>
+      </div>
+    </div>
+    <p id="start-error" class="error"></p>
+    <ul class="rules">
+      <li>🔥 You start with 3 torches. A wrong answer or a skip costs one.</li>
+      <li>⛏ Every 6 right answers you reach a deeper layer with harder questions, and find oil for one extra torch.</li>
+      <li>💎 "Name one…" questions: the rarer your answer, the more it is worth.</li>
+      <li>✏️ Typos are autocorrected. Almost right? You get one more try.</li>
+    </ul>
+  </section>
+
+  <section class="panel board">
+    <h2>Deepest descents</h2>
+    <ol id="board-runs" class="board-list"><li class="muted">Nobody has gone down yet.</li></ol>
+    <h2>Explorers</h2>
+    <ol id="board-players" class="board-list"></ol>
+    <div id="hardest-wrap" hidden>
+      <h2>Toughest questions so far</h2>
+      <ol id="board-hardest" class="board-list small"></ol>
+    </div>
+  </section>
+</main>
+
+<!-- SOLO GAME -->
+<main id="screen-game" class="screen">
+  <div class="hud">
+    <div class="torches" id="torches" aria-label="Torches"></div>
+    <div class="zone-name" id="zone-name">The Entrance</div>
+    <div class="stats">
+      <span title="Score">💎 <b id="score">0</b></span>
+      <span title="Streak">⚡ <b id="streak">0</b></span>
+    </div>
+  </div>
+
+  <div class="game-layout">
+    <aside class="depth-meter" aria-label="Depth">
+      <div class="depth-rope"><div class="depth-fill" id="depth-fill"></div><div class="climber" id="climber">🧗</div></div>
+      <div class="depth-value"><b id="depth">0</b> m</div>
+      <div class="depth-rank" id="rank">Caveling</div>
+    </aside>
+
+    <section class="panel question-panel">
+      <div class="q-meta">
+        <span class="q-cat" id="q-cat">Category</span>
+        <span class="q-diff" id="q-diff" title="Difficulty"></span>
+      </div>
+      <h2 class="q-text" id="q-text">…</h2>
+      <div class="q-pct" id="q-pct"></div>
+
+      <form id="answer-form" autocomplete="off">
+        <input id="answer" placeholder="Type your answer…" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button type="submit" class="btn primary">Answer</button>
+      </form>
+      <div class="actions">
+        <button id="btn-hint" class="btn ghost" type="button">💡 Hint <small>(half points)</small></button>
+        <button id="btn-skip" class="btn ghost" type="button">⏭ Skip <small>(−1 torch)</small></button>
+        <button id="btn-quit" class="btn ghost" type="button">⬆ Climb out</button>
+      </div>
+      <div id="hint" class="hint"></div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+      <div class="zone-progress"><div id="zone-bar"></div></div>
+    </section>
+  </div>
+</main>
+
+<!-- SOLO GAME OVER -->
+<main id="screen-over" class="screen">
+  <section class="panel over-panel">
+    <div class="over-icon">🕯️</div>
+    <h1>Your last torch goes out…</h1>
+    <p class="over-depth"><b id="over-depth">0</b> metres deep</p>
+    <p id="over-detail" class="muted"></p>
+    <p id="over-best" class="highlight"></p>
+    <div class="row center">
+      <button id="btn-again" class="btn primary">Descend again ⛏</button>
+      <button id="btn-home" class="btn ghost">Leaderboard</button>
+    </div>
+  </section>
+</main>
+
+<!-- SHOWDOWN -->
+<main id="screen-showdown" class="screen">
+  <section class="panel sd-panel">
+    <!-- lobby -->
+    <div id="sd-lobby">
+      <div class="sd-code">
+        <div class="muted">Showdown code, share it with your friends</div>
+        <div class="code" id="sd-code">----</div>
+      </div>
+      <div class="players" id="sd-lobby-players"></div>
+      <p class="muted" style="text-align:center" id="sd-lobby-info"></p>
+      <div class="row center">
+        <button id="btn-sd-start" class="btn primary">Start the showdown ⚔</button>
+        <button class="btn ghost sd-leave" type="button">Leave</button>
+      </div>
+    </div>
+
+    <!-- question -->
+    <div id="sd-question" hidden>
+      <div class="sd-head"><span id="sd-round">Round 1/8</span><span id="sd-cat"></span><span id="sd-time">30s</span></div>
+      <div class="timer"><div id="sd-timer"></div></div>
+      <h2 class="q-text" id="sd-q-text">…</h2>
+      <div class="q-pct" id="sd-q-info"></div>
+      <form id="sd-form" autocomplete="off">
+        <input id="sd-answer" placeholder="The rarer the better…" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <button type="submit" class="btn primary">Lock in</button>
+      </form>
+      <div id="sd-feedback" class="feedback"></div>
+      <div class="players" id="sd-q-players"></div>
+    </div>
+
+    <!-- reveal -->
+    <div id="sd-reveal" hidden>
+      <div class="sd-head"><span id="sd-r-round"></span><span></span><span id="sd-r-time"></span></div>
+      <h2 class="q-text" id="sd-r-text"></h2>
+      <table class="reveal-table"><tbody id="sd-r-rows"></tbody></table>
+      <p class="muted" id="sd-r-common"></p>
+      <p class="muted" id="sd-r-missed"></p>
+      <div class="players" id="sd-r-players"></div>
+      <div class="row center"><button id="btn-sd-next" class="btn primary">Next question ▶</button></div>
+    </div>
+
+    <!-- final -->
+    <div id="sd-final" hidden>
+      <div class="over-icon" style="text-align:center">🏆</div>
+      <h1 style="text-align:center" id="sd-winner"></h1>
+      <ol class="podium" id="sd-podium"></ol>
+      <div class="row center">
+        <button id="btn-sd-again" class="btn primary">Rematch ⚔</button>
+        <button class="btn ghost sd-leave" type="button">Back to start</button>
+      </div>
+      <p class="muted" style="text-align:center" id="sd-final-info"></p>
+    </div>
+  </section>
+</main>
+
+<div id="toast" class="toast"></div>
+<script src="/game.js"></script>
+</body>
+</html>

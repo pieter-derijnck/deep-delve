@@ -1,0 +1,6330 @@
+[
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the capital of France?",
+  "a": [
+   "Paris"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Nature",
+  "q": "How many legs does a spider have?",
+  "a": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "Which planet is closest to the Sun?",
+  "a": [
+   "Mercury"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the largest ocean on Earth?",
+  "a": [
+   "Pacific Ocean",
+   "Pacific"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "How many days are there in a leap year?",
+  "a": [
+   "366"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Arts & Literature",
+  "q": "What colour do you get when you mix blue and yellow paint?",
+  "a": [
+   "green"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Belgium",
+  "q": "What is the capital of Belgium?",
+  "a": [
+   "Brussels",
+   "Bruxelles",
+   "Brussel"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Which metal is liquid at room temperature?",
+  "a": [
+   "mercury",
+   "quicksilver"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Arts & Literature",
+  "q": "Who painted the Mona Lisa?",
+  "a": [
+   "Leonardo da Vinci",
+   "da Vinci",
+   "Leonardo"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "In which country are the pyramids of Giza?",
+  "a": [
+   "Egypt"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Sports",
+  "q": "How many players per team are on the pitch in football (soccer)?",
+  "a": [
+   "11",
+   "eleven"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "What is the largest animal that has ever lived?",
+  "a": [
+   "blue whale"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the official language of Brazil?",
+  "a": [
+   "Portuguese"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the capital of Italy?",
+  "a": [
+   "Rome",
+   "Roma"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Which bird is the only one that can truly fly backwards?",
+  "a": [
+   "hummingbird",
+   "humming bird"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "What is the hardest natural material?",
+  "a": [
+   "diamond"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Which gas do plants take in for photosynthesis?",
+  "a": [
+   "carbon dioxide",
+   "CO2"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the highest mountain in the world?",
+  "a": [
+   "Mount Everest",
+   "Everest"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Which river flows through London?",
+  "a": [
+   "Thames",
+   "River Thames"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "What is the smallest prime number?",
+  "a": [
+   "2",
+   "two"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Maths",
+  "q": "How many sides does a hexagon have?",
+  "a": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the capital of Spain?",
+  "a": [
+   "Madrid"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Which bird lays the largest eggs?",
+  "a": [
+   "ostrich"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Arts & Literature",
+  "q": "Who wrote 'Romeo and Juliet'?",
+  "a": [
+   "William Shakespeare",
+   "Shakespeare"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Music",
+  "q": "Which instrument usually has 88 keys?",
+  "a": [
+   "piano",
+   "grand piano"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "Which planet is known as the Red Planet?",
+  "a": [
+   "Mars"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Nature",
+  "q": "Which Australian marsupial hops around and carries its young in a pouch?",
+  "a": [
+   "kangaroo"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "Which country is shaped like a boot?",
+  "a": [
+   "Italy"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Australia?",
+  "a": [
+   "Canberra"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Canada?",
+  "a": [
+   "Ottawa"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "In which year did the Berlin Wall fall?",
+  "a": [
+   "1989"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Who was the first person to walk on the Moon?",
+  "a": [
+   "Neil Armstrong",
+   "Armstrong"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "How many bones does an adult human have?",
+  "a": [
+   "206"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the longest river in Europe?",
+  "a": [
+   "Volga"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Who came up with the theory of relativity?",
+  "a": [
+   "Albert Einstein",
+   "Einstein"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "In which country is Machu Picchu?",
+  "a": [
+   "Peru"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the currency of Japan?",
+  "a": [
+   "yen",
+   "Japanese yen"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "Which planet has the most famous rings?",
+  "a": [
+   "Saturn"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Music",
+  "q": "How many strings does a standard guitar have?",
+  "a": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Music",
+  "q": "Which composer went deaf but kept composing, including his Ninth Symphony?",
+  "a": [
+   "Ludwig van Beethoven",
+   "Beethoven"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the largest desert in Africa?",
+  "a": [
+   "Sahara",
+   "Sahara Desert"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "History",
+  "q": "In which city is the Colosseum?",
+  "a": [
+   "Rome",
+   "Roma"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Nature",
+  "q": "Which organ pumps blood around your body?",
+  "a": [
+   "heart"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Which teenage girl's wartime diary was published as 'The Diary of a Young Girl'?",
+  "a": [
+   "Anne Frank"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Belgium",
+  "q": "Which comic hero, created in Belgium, has a white dog called Snowy?",
+  "a": [
+   "Tintin"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Belgium",
+  "q": "Who created Tintin?",
+  "a": [
+   "Hergé",
+   "Georges Remi"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Belgium",
+  "q": "Which Belgian cyclist was nicknamed 'The Cannibal'?",
+  "a": [
+   "Eddy Merckx",
+   "Merckx"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the capital of the Netherlands?",
+  "a": [
+   "Amsterdam"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the largest country in the world by area?",
+  "a": [
+   "Russia"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Sports",
+  "q": "How many players per team are on the court in basketball?",
+  "a": [
+   "5",
+   "five"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "At how many degrees Celsius does water boil at sea level?",
+  "a": [
+   "100",
+   "one hundred"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "What is the fastest land animal?",
+  "a": [
+   "cheetah"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "Which blood type is known as the universal donor?",
+  "a": [
+   "O negative",
+   "O neg",
+   "0 negative",
+   "O minus"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "What is the name of Saturn's largest moon?",
+  "a": [
+   "Titan"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Turkey?",
+  "a": [
+   "Ankara"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Sports",
+  "q": "Which country won the 2014 FIFA World Cup?",
+  "a": [
+   "Germany"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "History",
+  "q": "In which country did the ancient Olympic Games begin?",
+  "a": [
+   "Greece"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Who painted 'The Starry Night'?",
+  "a": [
+   "Vincent van Gogh",
+   "van Gogh"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "What is the largest planet in our solar system?",
+  "a": [
+   "Jupiter"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Maths",
+  "q": "How many degrees are in a right angle?",
+  "a": [
+   "90",
+   "ninety"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "What is the square root of 144?",
+  "a": [
+   "12",
+   "twelve"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "Which country has had the world's largest population since 2023?",
+  "a": [
+   "India"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Egypt?",
+  "a": [
+   "Cairo"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Which sea lies between Europe and Africa?",
+  "a": [
+   "Mediterranean Sea",
+   "Mediterranean"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "What is the process called in which plants use sunlight to make sugar?",
+  "a": [
+   "photosynthesis"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Which American inventor is famous for the light bulb?",
+  "a": [
+   "Thomas Edison",
+   "Edison"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "How many cards are in a standard deck without jokers?",
+  "a": [
+   "52"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Which Dutch painter created 'The Night Watch'?",
+  "a": [
+   "Rembrandt",
+   "Rembrandt van Rijn"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Which country gave the Statue of Liberty to the United States?",
+  "a": [
+   "France"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "What is the capital of Germany?",
+  "a": [
+   "Berlin"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "What is a young frog called?",
+  "a": [
+   "tadpole",
+   "polliwog"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Norway?",
+  "a": [
+   "Oslo"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Maths",
+  "q": "Which number is written as X in Roman numerals?",
+  "a": [
+   "10",
+   "ten"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "How many planets are in our solar system?",
+  "a": [
+   "8",
+   "eight"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Switzerland?",
+  "a": [
+   "Bern",
+   "Berne"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol Fe?",
+  "a": [
+   "iron"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol Au?",
+  "a": [
+   "gold"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Arts & Literature",
+  "q": "Who wrote 'Don Quixote'?",
+  "a": [
+   "Miguel de Cervantes",
+   "Cervantes"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "In which year did World War I begin?",
+  "a": [
+   "1914"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "In which year did humans first land on the Moon?",
+  "a": [
+   "1969"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the smallest country in the world?",
+  "a": [
+   "Vatican City",
+   "Vatican"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Which is the longest river in Africa?",
+  "a": [
+   "Nile",
+   "River Nile"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of New Zealand?",
+  "a": [
+   "Wellington"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Who is the king of the gods in Greek mythology?",
+  "a": [
+   "Zeus"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Which English scientist described gravity after (so the story goes) watching an apple fall?",
+  "a": [
+   "Isaac Newton",
+   "Newton"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Argentina?",
+  "a": [
+   "Buenos Aires"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the deepest ocean trench called?",
+  "a": [
+   "Mariana Trench",
+   "Marianas Trench",
+   "Mariana"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which gas makes up most of Earth's atmosphere?",
+  "a": [
+   "nitrogen"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which part of a cell is called its powerhouse?",
+  "a": [
+   "mitochondrion",
+   "mitochondria"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Who was the first President of the United States?",
+  "a": [
+   "George Washington",
+   "Washington"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Morocco?",
+  "a": [
+   "Rabat"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Which city used to be called Constantinople?",
+  "a": [
+   "Istanbul"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Music",
+  "q": "Who composed 'The Four Seasons'?",
+  "a": [
+   "Antonio Vivaldi",
+   "Vivaldi"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "Which country has the most time zones, counting overseas territories?",
+  "a": [
+   "France"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "What is the longest bone in the human body?",
+  "a": [
+   "femur",
+   "thigh bone",
+   "thighbone"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of South Korea?",
+  "a": [
+   "Seoul"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "In which country is the desert city of Timbuktu?",
+  "a": [
+   "Mali"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Kenya?",
+  "a": [
+   "Nairobi"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Who wrote 'Pride and Prejudice'?",
+  "a": [
+   "Jane Austen",
+   "Austen"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Who wrote the novel 'Nineteen Eighty-Four'?",
+  "a": [
+   "George Orwell",
+   "Orwell",
+   "Eric Blair"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Belgium",
+  "q": "Which Belgian painter wrote 'Ceci n'est pas une pipe' under a painting of a pipe?",
+  "a": [
+   "René Magritte",
+   "Magritte"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Belgium",
+  "q": "How many provinces does Belgium have?",
+  "a": [
+   "10",
+   "ten"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Belgium",
+  "q": "In which city is the Atomium?",
+  "a": [
+   "Brussels",
+   "Bruxelles",
+   "Brussel"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Portugal?",
+  "a": [
+   "Lisbon",
+   "Lisboa"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol Ag?",
+  "a": [
+   "silver"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "What do you call a polygon with eight sides?",
+  "a": [
+   "octagon"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Which English king married six times?",
+  "a": [
+   "Henry VIII",
+   "Henry the Eighth",
+   "Henry 8"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which Scottish scientist discovered penicillin?",
+  "a": [
+   "Alexander Fleming",
+   "Fleming"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Greece?",
+  "a": [
+   "Athens",
+   "Athina"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which planet spins on its side compared to the others?",
+  "a": [
+   "Uranus"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "How many teeth does an adult usually have, including wisdom teeth?",
+  "a": [
+   "32",
+   "thirty-two"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the largest country in South America?",
+  "a": [
+   "Brazil"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the currency of the United Kingdom?",
+  "a": [
+   "pound",
+   "pound sterling",
+   "British pound",
+   "sterling"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Which ocean lies between Africa and Australia?",
+  "a": [
+   "Indian Ocean",
+   "Indian"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Nature",
+  "q": "What is the largest living reptile?",
+  "a": [
+   "saltwater crocodile",
+   "crocodile",
+   "saltie"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Poland?",
+  "a": [
+   "Warsaw",
+   "Warszawa"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Maths",
+  "q": "Which number is roughly 3.14?",
+  "a": [
+   "pi"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "What is a blood vessel that carries blood away from the heart called?",
+  "a": [
+   "artery"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the largest coral reef system in the world?",
+  "a": [
+   "Great Barrier Reef"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "History",
+  "q": "Which explorer reached the Americas in 1492?",
+  "a": [
+   "Christopher Columbus",
+   "Columbus"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Sports",
+  "q": "Which chess piece always moves diagonally?",
+  "a": [
+   "bishop"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "How many squares are on a chessboard?",
+  "a": [
+   "64"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "What is the capital of Ireland?",
+  "a": [
+   "Dublin"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Which French emperor lost the Battle of Waterloo?",
+  "a": [
+   "Napoleon",
+   "Napoleon Bonaparte"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "In which year was the Battle of Waterloo?",
+  "a": [
+   "1815"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Belgium",
+  "q": "On which date is Belgium's national day?",
+  "a": [
+   "21 July",
+   "July 21",
+   "21st of July"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Belgium",
+  "q": "Which king of the Belgians has reigned since 2013?",
+  "a": [
+   "Philippe",
+   "Filip",
+   "King Philippe"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "History",
+  "q": "What is the picture writing of ancient Egypt called?",
+  "a": [
+   "hieroglyphs",
+   "hieroglyphics"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the capital of Kazakhstan?",
+  "a": [
+   "Astana",
+   "Nur-Sultan"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the capital of Myanmar?",
+  "a": [
+   "Naypyidaw",
+   "Naypyitaw",
+   "Nay Pyi Taw"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the capital of Bhutan?",
+  "a": [
+   "Thimphu",
+   "Thimpu"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the capital of Mongolia?",
+  "a": [
+   "Ulaanbaatar",
+   "Ulan Bator"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which element has atomic number 1?",
+  "a": [
+   "hydrogen"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol W?",
+  "a": [
+   "tungsten",
+   "wolfram"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol K?",
+  "a": [
+   "potassium"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol Pb?",
+  "a": [
+   "lead"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "What is the largest moon of Jupiter, and of the whole solar system?",
+  "a": [
+   "Ganymede"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Arts & Literature",
+  "q": "Which Russian author wrote 'War and Peace'?",
+  "a": [
+   "Leo Tolstoy",
+   "Tolstoy",
+   "Tolstoj"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Arts & Literature",
+  "q": "Which ancient Greek poet is credited with 'The Odyssey'?",
+  "a": [
+   "Homer"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Belgium",
+  "q": "Which painter created the Ghent Altarpiece with his brother Hubert?",
+  "a": [
+   "Jan van Eyck",
+   "van Eyck"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Belgium",
+  "q": "Which Flemish painter made 'The Peasant Wedding' and 'The Tower of Babel'?",
+  "a": [
+   "Pieter Bruegel",
+   "Bruegel",
+   "Brueghel",
+   "Pieter Bruegel the Elder"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Belgium",
+  "q": "In which year did Belgium become independent?",
+  "a": [
+   "1830"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Belgium",
+  "q": "Which Belgian invented the saxophone?",
+  "a": [
+   "Adolphe Sax",
+   "Sax"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Science",
+  "q": "What is the boundary between Earth's crust and mantle called?",
+  "a": [
+   "Moho",
+   "Mohorovicic discontinuity"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the highest mountain in Africa?",
+  "a": [
+   "Kilimanjaro",
+   "Mount Kilimanjaro",
+   "Kibo"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the world's highest waterfall, in Venezuela?",
+  "a": [
+   "Angel Falls",
+   "Salto Angel",
+   "Angel"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Reykjavik is the capital of which country?",
+  "a": [
+   "Iceland"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "How many chromosomes does a human normally have?",
+  "a": [
+   "46"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "Which vitamin does your skin make in sunlight?",
+  "a": [
+   "vitamin D",
+   "D"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Nature",
+  "q": "What is the smallest bone in the human body?",
+  "a": [
+   "stapes",
+   "stirrup"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Arts & Literature",
+  "q": "Which Florentine wrote 'The Prince'?",
+  "a": [
+   "Niccolò Machiavelli",
+   "Machiavelli"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "In which year did the French Revolution begin?",
+  "a": [
+   "1789"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "History",
+  "q": "Which of the Seven Wonders of the Ancient World stood in Alexandria?",
+  "a": [
+   "lighthouse",
+   "Lighthouse of Alexandria",
+   "Pharos"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Nature",
+  "q": "Which bird reaches the highest speed when diving?",
+  "a": [
+   "peregrine falcon",
+   "peregrine"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Science",
+  "q": "Which English doctor developed the first vaccine, against smallpox, around 1796?",
+  "a": [
+   "Edward Jenner",
+   "Jenner"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Who is the Greek goddess of wisdom?",
+  "a": [
+   "Athena",
+   "Pallas Athena"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "History",
+  "q": "What is the Roman name of Ares, the Greek god of war?",
+  "a": [
+   "Mars"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "Which country has the longest coastline in the world?",
+  "a": [
+   "Canada"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "In which very salty sea can you float easily, between Israel and Jordan?",
+  "a": [
+   "Dead Sea"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Music",
+  "q": "Who composed the opera 'The Magic Flute'?",
+  "a": [
+   "Wolfgang Amadeus Mozart",
+   "Mozart"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "What do you call a number divisible only by 1 and itself?",
+  "a": [
+   "prime number",
+   "prime"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Maths",
+  "q": "What is 2 to the power of 10?",
+  "a": [
+   "1024"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which particle in an atom's nucleus has no electric charge?",
+  "a": [
+   "neutron"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which Russian chemist created the periodic table?",
+  "a": [
+   "Dmitri Mendeleev",
+   "Mendeleev",
+   "Mendeleyev"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Vietnam?",
+  "a": [
+   "Hanoi"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Peru?",
+  "a": [
+   "Lima"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "Which mountain range in Russia forms the border between Europe and Asia?",
+  "a": [
+   "Ural Mountains",
+   "Urals",
+   "Ural"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the largest island in the world?",
+  "a": [
+   "Greenland"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the deepest lake in the world?",
+  "a": [
+   "Lake Baikal",
+   "Baikal"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Music",
+  "q": "In which Austrian city was Mozart born?",
+  "a": [
+   "Salzburg"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Which pharaoh's almost untouched tomb was discovered in 1922?",
+  "a": [
+   "Tutankhamun",
+   "Tutankhamen",
+   "King Tut",
+   "Tut"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Belgium",
+  "q": "Which Belgian priest and astronomer first proposed what became the Big Bang theory?",
+  "a": [
+   "Georges Lemaître",
+   "Lemaître"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Belgium",
+  "q": "Which Belgian inventor built a practical dynamo in 1871?",
+  "a": [
+   "Zénobe Gramme",
+   "Gramme"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Belgium",
+  "q": "Which Flemish cartographer gave his name to a famous map projection?",
+  "a": [
+   "Gerardus Mercator",
+   "Mercator"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the capital of Burkina Faso?",
+  "a": [
+   "Ouagadougou"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the capital of Kyrgyzstan?",
+  "a": [
+   "Bishkek"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Which mammal can truly fly?",
+  "a": [
+   "bat"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which element is the most common in the universe?",
+  "a": [
+   "hydrogen"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "History",
+  "q": "In which year did Henry IV of France issue the Edict of Nantes?",
+  "a": [
+   "1598"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Sports",
+  "q": "Who won the very first Tour de France in 1903?",
+  "a": [
+   "Maurice Garin",
+   "Garin"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Maths",
+  "q": "Which British mathematician proved Fermat's Last Theorem in the 1990s?",
+  "a": [
+   "Andrew Wiles",
+   "Wiles"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "What is the largest organ of the human body?",
+  "a": [
+   "skin"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "History",
+  "q": "Which Byzantine emperor had the current Hagia Sophia built in the 6th century?",
+  "a": [
+   "Justinian",
+   "Justinian I"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "What is the nearest star to the Sun?",
+  "a": [
+   "Proxima Centauri",
+   "Proxima"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which man from Delft first saw bacteria through his home-made microscope?",
+  "a": [
+   "Antonie van Leeuwenhoek",
+   "van Leeuwenhoek",
+   "Leeuwenhoek"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "Which protein gives red blood cells their colour?",
+  "a": [
+   "haemoglobin",
+   "hemoglobin"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "Which country has the most islands in the world?",
+  "a": [
+   "Sweden"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the official capital of Sri Lanka?",
+  "a": [
+   "Sri Jayawardenepura Kotte",
+   "Kotte"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Belgium",
+  "q": "What is the highest point in Belgium?",
+  "a": [
+   "Signal de Botrange",
+   "Botrange"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Belgium",
+  "q": "On which river does Antwerp lie?",
+  "a": [
+   "Scheldt",
+   "Schelde",
+   "Escaut"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Science",
+  "q": "Which element has the chemical symbol Na?",
+  "a": [
+   "sodium"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "What is the unit of electrical resistance?",
+  "a": [
+   "ohm"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "What is the SI unit of force?",
+  "a": [
+   "newton"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Maths",
+  "q": "Which mathematical constant begins 2.718...?",
+  "a": [
+   "e",
+   "Euler's number",
+   "Euler number",
+   "Euler"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Who was the first person to win two Nobel Prizes, in physics and chemistry?",
+  "a": [
+   "Marie Curie",
+   "Curie",
+   "Marie Sklodowska-Curie"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "In which year did the Titanic sink?",
+  "a": [
+   "1912"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Which Greek philosopher was Plato's teacher?",
+  "a": [
+   "Socrates"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "History",
+  "q": "Which philosopher studied under Plato and tutored Alexander the Great?",
+  "a": [
+   "Aristotle"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "Which country used to be called Siam?",
+  "a": [
+   "Thailand"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "Which country used to be called Persia?",
+  "a": [
+   "Iran"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Belgium",
+  "q": "Which African country was once the Belgian Congo?",
+  "a": [
+   "Democratic Republic of the Congo",
+   "DR Congo",
+   "Congo",
+   "DRC"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the constitutional capital of Bolivia?",
+  "a": [
+   "Sucre"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the second-highest mountain in the world?",
+  "a": [
+   "K2"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "Which strait separates Spain from Morocco?",
+  "a": [
+   "Strait of Gibraltar",
+   "Gibraltar"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Sports",
+  "q": "How many kilometres long is a marathon?",
+  "a": [
+   "42.195",
+   "42,195",
+   "42"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Which canal links the Mediterranean Sea with the Red Sea?",
+  "a": [
+   "Suez Canal",
+   "Suez"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Arts & Literature",
+  "q": "Who painted 'Guernica'?",
+  "a": [
+   "Pablo Picasso",
+   "Picasso"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "In which Paris museum does the Mona Lisa hang?",
+  "a": [
+   "Louvre",
+   "the Louvre"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Cuba?",
+  "a": [
+   "Havana",
+   "La Habana"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "What is the capital of Hungary?",
+  "a": [
+   "Budapest"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Which Roman emperor supposedly played music while Rome burned in AD 64?",
+  "a": [
+   "Nero"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Which animal is on the WWF logo?",
+  "a": [
+   "giant panda",
+   "panda"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "What is the name of Agatha Christie's Belgian detective?",
+  "a": [
+   "Hercule Poirot",
+   "Poirot"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Geography",
+  "q": "Which country produces the most coffee?",
+  "a": [
+   "Brazil"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the largest lake in Africa?",
+  "a": [
+   "Lake Victoria",
+   "Victoria"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Nature",
+  "q": "Which organ produces insulin?",
+  "a": [
+   "pancreas"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Science",
+  "q": "Which instrument measures air pressure?",
+  "a": [
+   "barometer"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Geography",
+  "q": "Which city is nicknamed 'The Big Apple'?",
+  "a": [
+   "New York",
+   "New York City",
+   "NYC"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Music",
+  "q": "Which British band sang 'Bohemian Rhapsody'?",
+  "a": [
+   "Queen"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Music",
+  "q": "Which Belgian singer wrote 'Ne me quitte pas'?",
+  "a": [
+   "Jacques Brel",
+   "Brel"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Music",
+  "q": "Who sang 'Thriller'?",
+  "a": [
+   "Michael Jackson",
+   "Jackson"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Sports",
+  "q": "In which sport do teams compete for the Stanley Cup?",
+  "a": [
+   "ice hockey",
+   "hockey"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Sports",
+  "q": "How many rings are on the Olympic flag?",
+  "a": [
+   "5",
+   "five"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Sports",
+  "q": "Which Belgian city hosted the 1920 Summer Olympics?",
+  "a": [
+   "Antwerp",
+   "Antwerpen",
+   "Anvers"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Sports",
+  "q": "Which country won the first FIFA World Cup in 1930?",
+  "a": [
+   "Uruguay"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Sports",
+  "q": "How many points is a touchdown worth in American football?",
+  "a": [
+   "6",
+   "six"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Sports",
+  "q": "Which tennis player has won the French Open the most times?",
+  "a": [
+   "Rafael Nadal",
+   "Nadal"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Sports",
+  "q": "How many minutes does a normal football match last, without stoppage time?",
+  "a": [
+   "90",
+   "ninety"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 1,
+  "cat": "Science",
+  "q": "What is the name of the natural satellite that orbits Earth?",
+  "a": [
+   "Moon",
+   "the Moon",
+   "Luna"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Arts & Literature",
+  "q": "Who wrote 'The Little Prince'?",
+  "a": [
+   "Antoine de Saint-Exupéry",
+   "Saint-Exupéry",
+   "Saint Exupery"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "What is the name of the wizarding school in the Harry Potter books?",
+  "a": [
+   "Hogwarts"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "Arts & Literature",
+  "q": "Who wrote 'The Lord of the Rings'?",
+  "a": [
+   "J.R.R. Tolkien",
+   "Tolkien"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "How many hearts does an octopus have?",
+  "a": [
+   "3",
+   "three"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Nature",
+  "q": "What does a giant panda eat almost exclusively?",
+  "a": [
+   "bamboo"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Which microorganism makes bread dough rise?",
+  "a": [
+   "yeast",
+   "baker's yeast"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "Which Macedonian king built an empire reaching India and died in 323 BC?",
+  "a": [
+   "Alexander the Great",
+   "Alexander"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "History",
+  "q": "In which year was the United Nations founded?",
+  "a": [
+   "1945"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "History",
+  "q": "Who was the first female Prime Minister of the United Kingdom?",
+  "a": [
+   "Margaret Thatcher",
+   "Thatcher"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 3,
+  "cat": "History",
+  "q": "In which city was John F. Kennedy assassinated in 1963?",
+  "a": [
+   "Dallas"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the capital of Ukraine?",
+  "a": [
+   "Kyiv",
+   "Kiev"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Geography",
+  "q": "What is the capital of Eritrea?",
+  "a": [
+   "Asmara"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Geography",
+  "q": "What is the capital of Ethiopia?",
+  "a": [
+   "Addis Ababa"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Science",
+  "q": "Which fundamental force holds the particles of an atomic nucleus together?",
+  "a": [
+   "strong nuclear force",
+   "strong force",
+   "strong interaction"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 5,
+  "cat": "Nature",
+  "q": "Apart from echidnas, which mammal lays eggs?",
+  "a": [
+   "platypus",
+   "duck-billed platypus"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "What do the angles inside a triangle add up to, in degrees?",
+  "a": [
+   "180"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "What do you call a triangle with three equal sides?",
+  "a": [
+   "equilateral",
+   "equilateral triangle"
+  ]
+ },
+ {
+  "type": "single",
+  "lvl": 4,
+  "cat": "Maths",
+  "q": "What is 5 factorial (5!)?",
+  "a": [
+   "120"
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a planet in our solar system.",
+  "a": [
+   {
+    "n": [
+     "Mercury"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Venus"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Earth"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Mars"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Jupiter"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Saturn"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Uranus"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Neptune"
+    ],
+    "p": 5
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country in South America.",
+  "a": [
+   {
+    "n": [
+     "Brazil"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Argentina"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Chile"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Peru"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Colombia"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Venezuela"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Ecuador"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Bolivia"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Paraguay"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Uruguay"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Guyana"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Suriname"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a continent.",
+  "a": [
+   {
+    "n": [
+     "Europe"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Asia"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Africa"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "North America",
+     "America"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "South America"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Australia",
+     "Oceania",
+     "Australasia"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Antarctica"
+    ],
+    "p": 3
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a colour of the rainbow.",
+  "a": [
+   {
+    "n": [
+     "red"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "orange"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "yellow"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "green"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "blue"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "indigo"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "violet",
+     "purple"
+    ],
+    "p": 4
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Sports",
+  "q": "Name a chess piece.",
+  "a": [
+   {
+    "n": [
+     "king"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "queen"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "rook",
+     "castle"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "bishop"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "knight",
+     "horse"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "pawn"
+    ],
+    "p": 6
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a letter of the Greek alphabet.",
+  "a": [
+   {
+    "n": [
+     "alpha"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "beta"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "gamma"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "delta"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "epsilon"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "zeta"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "eta"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "theta"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "iota"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "kappa"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "lambda"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "mu"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "nu"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "xi"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "omicron"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "pi"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "rho"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "sigma"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "tau"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "upsilon"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "phi"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "chi"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "psi"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "omega"
+    ],
+    "p": 6
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a noble gas.",
+  "a": [
+   {
+    "n": [
+     "helium"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "neon"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "argon"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "krypton"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "xenon"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "radon"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "oganesson"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country that borders Germany.",
+  "a": [
+   {
+    "n": [
+     "France"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Netherlands",
+     "Holland"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Belgium"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Austria"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Poland"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Switzerland"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Denmark"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Czech Republic",
+     "Czechia"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Luxembourg"
+    ],
+    "p": 3
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a US state.",
+  "a": [
+   {
+    "n": [
+     "California"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Texas"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Florida"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "New York"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Alaska"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Hawaii"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Washington"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Nevada"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Arizona"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Illinois"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Ohio"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Colorado"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Georgia"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Michigan"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Massachusetts"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "New Jersey"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Pennsylvania"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Virginia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "North Carolina"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "South Carolina"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Oregon"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Utah"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Louisiana"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Tennessee"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Kentucky"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Kansas"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Montana"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Alabama"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Mississippi"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Minnesota"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Wisconsin"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Missouri"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Maine"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Vermont"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "New Hampshire"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Connecticut"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Rhode Island"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Delaware"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Maryland"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "West Virginia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Indiana"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Iowa"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Nebraska"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "North Dakota"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "South Dakota"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Oklahoma"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Arkansas"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "New Mexico"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Idaho"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Wyoming"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a member state of the European Union.",
+  "a": [
+   {
+    "n": [
+     "France"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Germany"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Italy"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Spain"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Belgium"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Netherlands",
+     "Holland"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Portugal"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Austria"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Poland"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Sweden"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Greece"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Ireland"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Denmark"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Finland"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Luxembourg"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Czech Republic",
+     "Czechia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Hungary"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Romania"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Bulgaria"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Croatia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Slovakia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Slovenia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Estonia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Latvia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Lithuania"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Malta"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Cyprus"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a G7 country.",
+  "a": [
+   {
+    "n": [
+     "United States",
+     "USA",
+     "US",
+     "America"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "United Kingdom",
+     "UK",
+     "Britain",
+     "Great Britain",
+     "England"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "France"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Germany"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Japan"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Italy"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Canada"
+    ],
+    "p": 4
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Name a bone in the human body.",
+  "a": [
+   {
+    "n": [
+     "femur",
+     "thigh bone"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "skull",
+     "cranium"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "rib"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "tibia",
+     "shin bone"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "fibula"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "humerus"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "radius"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "ulna"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "spine",
+     "vertebra",
+     "backbone",
+     "vertebrae"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "pelvis",
+     "hip bone"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "clavicle",
+     "collarbone"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "scapula",
+     "shoulder blade"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "sternum",
+     "breastbone"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "patella",
+     "kneecap"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "jaw",
+     "mandible",
+     "jawbone"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "maxilla"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "coccyx",
+     "tailbone"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "sacrum"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "stapes",
+     "stirrup"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "incus",
+     "anvil"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "malleus",
+     "hammer"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "hyoid"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "phalanx",
+     "phalanges"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "metacarpal"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "metatarsal"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "carpal"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "tarsal"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "talus"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "calcaneus",
+     "heel bone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "scaphoid"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "nasal bone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "zygomatic",
+     "cheekbone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "temporal bone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "occipital bone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "frontal bone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "parietal bone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "sphenoid"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "ethmoid"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Name an organ of the human body.",
+  "a": [
+   {
+    "n": [
+     "heart"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "brain"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "lungs",
+     "lung"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "liver"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "kidney",
+     "kidneys"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "stomach"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "skin"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "intestines",
+     "intestine",
+     "bowel",
+     "small intestine",
+     "large intestine",
+     "colon"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "pancreas"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "spleen"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "bladder"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "gallbladder"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "appendix"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "thyroid"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "eye",
+     "eyes"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "tongue"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "oesophagus",
+     "esophagus"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "uterus",
+     "womb"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Name a play by William Shakespeare.",
+  "a": [
+   {
+    "n": [
+     "Romeo and Juliet"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Hamlet"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Macbeth"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Othello"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "King Lear"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "A Midsummer Night's Dream"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "The Tempest"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Julius Caesar"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Much Ado About Nothing"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Twelfth Night"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "The Merchant of Venice"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "The Taming of the Shrew"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "As You Like It"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Richard III"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Henry V"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Antony and Cleopatra"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Richard II"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Henry IV"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Henry VI"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Henry VIII"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "King John"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Coriolanus"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Titus Andronicus"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Timon of Athens"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Troilus and Cressida"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Cymbeline"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Pericles"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "The Winter's Tale"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Measure for Measure"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "All's Well That Ends Well"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "The Comedy of Errors"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "The Two Gentlemen of Verona"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Love's Labour's Lost"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "The Merry Wives of Windsor"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "The Two Noble Kinsmen"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a sign of the zodiac.",
+  "a": [
+   {
+    "n": [
+     "Aries"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Taurus"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Gemini"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Cancer"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Leo"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Virgo"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Libra"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Scorpio"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Sagittarius"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Capricorn"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Aquarius"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Pisces"
+    ],
+    "p": 4
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country in Africa.",
+  "a": [
+   {
+    "n": [
+     "Egypt"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "South Africa"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Nigeria"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Kenya"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Morocco"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Ghana"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Ethiopia"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Algeria"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Tunisia"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Libya"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Congo",
+     "Democratic Republic of the Congo",
+     "DR Congo",
+     "DRC",
+     "Republic of the Congo"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Senegal"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Cameroon"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Ivory Coast",
+     "Côte d'Ivoire"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Tanzania"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Uganda"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Rwanda"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Somalia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Sudan"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "South Sudan"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Mali"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Madagascar"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Zimbabwe"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Zambia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Mozambique"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Angola"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Namibia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Botswana"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Malawi"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Niger"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Chad"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Burkina Faso"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Burundi"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Benin"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Togo"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Sierra Leone"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Liberia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Guinea"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Guinea-Bissau"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Equatorial Guinea"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Gabon"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Central African Republic"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Eritrea"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Djibouti"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Mauritania"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Gambia",
+     "The Gambia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Lesotho"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Eswatini",
+     "Swaziland"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Mauritius"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Seychelles"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Comoros"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Cape Verde",
+     "Cabo Verde"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Sao Tome and Principe",
+     "São Tomé and Príncipe"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name an ocean.",
+  "a": [
+   {
+    "n": [
+     "Pacific"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Atlantic"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Indian"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Arctic"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Southern",
+     "Antarctic"
+    ],
+    "p": 3
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a moon of Jupiter.",
+  "a": [
+   {
+    "n": [
+     "Io"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Europa"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Ganymede"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Callisto"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Amalthea"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Himalia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Thebe"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Metis"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Adrastea"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Elara"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Carme"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Pasiphae"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Sinope"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Ananke"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Leda"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Lysithea"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Name one of the twelve Olympian gods of Greek mythology.",
+  "a": [
+   {
+    "n": [
+     "Zeus"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Hera"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Poseidon"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Athena"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Apollo"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Artemis"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Ares"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Aphrodite"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Hermes"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Hephaestus"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Demeter"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Dionysus"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Hestia"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a Canadian province or territory.",
+  "a": [
+   {
+    "n": [
+     "Ontario"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Quebec"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "British Columbia"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Alberta"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Nova Scotia"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Manitoba"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Saskatchewan"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "New Brunswick"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Newfoundland and Labrador",
+     "Newfoundland"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Prince Edward Island"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Yukon"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Northwest Territories"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Nunavut"
+    ],
+    "p": 2
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name an Australian state or territory.",
+  "a": [
+   {
+    "n": [
+     "New South Wales"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Victoria"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Queensland"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Western Australia"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "South Australia"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Tasmania"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Northern Territory"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Australian Capital Territory",
+     "ACT"
+    ],
+    "p": 2
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Music",
+  "q": "Name a member of the Beatles.",
+  "a": [
+   {
+    "n": [
+     "John Lennon",
+     "Lennon"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Paul McCartney",
+     "McCartney"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "George Harrison",
+     "Harrison"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Ringo Starr",
+     "Ringo"
+    ],
+    "p": 6
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Music",
+  "q": "Name a member of ABBA.",
+  "a": [
+   {
+    "n": [
+     "Agnetha Fältskog",
+     "Agnetha"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Björn Ulvaeus",
+     "Björn",
+     "Bjorn"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Benny Andersson",
+     "Benny"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Anni-Frid Lyngstad",
+     "Frida",
+     "Anni-Frid"
+    ],
+    "p": 4
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Name an actor who played James Bond in an official Eon film.",
+  "a": [
+   {
+    "n": [
+     "Sean Connery",
+     "Connery"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Roger Moore",
+     "Moore"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Pierce Brosnan",
+     "Brosnan"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Daniel Craig",
+     "Craig"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Timothy Dalton",
+     "Dalton"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "George Lazenby",
+     "Lazenby"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Sports",
+  "q": "Name a Grand Slam tennis tournament.",
+  "a": [
+   {
+    "n": [
+     "Wimbledon"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "US Open"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "French Open",
+     "Roland Garros"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Australian Open"
+    ],
+    "p": 5
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "History",
+  "q": "Name one of the Seven Wonders of the Ancient World.",
+  "a": [
+   {
+    "n": [
+     "Great Pyramid of Giza",
+     "Pyramids",
+     "Pyramid of Giza",
+     "Great Pyramid"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Hanging Gardens of Babylon",
+     "Hanging Gardens"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Colossus of Rhodes",
+     "Colossus"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Lighthouse of Alexandria",
+     "Pharos"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Statue of Zeus at Olympia",
+     "Statue of Zeus"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Temple of Artemis",
+     "Temple of Artemis at Ephesus"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Mausoleum at Halicarnassus",
+     "Mausoleum of Halicarnassus",
+     "Mausoleum"
+    ],
+    "p": 2
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Sports",
+  "q": "Name a country that has won the men's FIFA World Cup.",
+  "a": [
+   {
+    "n": [
+     "Brazil"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Germany"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Argentina"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "France"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Italy"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Spain"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "England"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Uruguay"
+    ],
+    "p": 2
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a national language of Switzerland.",
+  "a": [
+   {
+    "n": [
+     "German"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "French"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Italian"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Romansh",
+     "Romansch"
+    ],
+    "p": 2
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country in Central America.",
+  "a": [
+   {
+    "n": [
+     "Mexico"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Panama"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Costa Rica"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Guatemala"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Honduras"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Nicaragua"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "El Salvador"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Belize"
+    ],
+    "p": 2
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a Nordic country.",
+  "a": [
+   {
+    "n": [
+     "Sweden"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Norway"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Denmark"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Finland"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Iceland"
+    ],
+    "p": 4
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Name one of the seven dwarfs in Disney's 'Snow White'.",
+  "a": [
+   {
+    "n": [
+     "Dopey"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Grumpy"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Doc"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Happy"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Sleepy"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Bashful"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Sneezy"
+    ],
+    "p": 5
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a state of matter.",
+  "a": [
+   {
+    "n": [
+     "solid"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "liquid"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "gas"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "plasma"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Bose-Einstein condensate"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "Name a type of triangle.",
+  "a": [
+   {
+    "n": [
+     "equilateral"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "isosceles"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "scalene"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "right",
+     "right-angled"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "acute"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "obtuse"
+    ],
+    "p": 3
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Nature",
+  "q": "Name a bird that cannot fly.",
+  "a": [
+   {
+    "n": [
+     "penguin"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "ostrich"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "emu"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "kiwi"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "cassowary"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "rhea"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "kakapo"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "takahe"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "dodo"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "steamer duck"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "moa"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country the river Danube flows through.",
+  "a": [
+   {
+    "n": [
+     "Germany"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Austria"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Hungary"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Slovakia"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Serbia"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Romania"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Bulgaria"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Croatia"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Moldova"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Ukraine"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Music",
+  "q": "Name a string instrument of a symphony orchestra.",
+  "a": [
+   {
+    "n": [
+     "violin"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "viola"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "cello"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "double bass",
+     "bass",
+     "contrabass"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "harp"
+    ],
+    "p": 3
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country whose English name begins with 'I'.",
+  "a": [
+   {
+    "n": [
+     "Italy"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "India"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "Ireland"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Iceland"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Iran"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Iraq"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Indonesia"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Israel"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Ivory Coast"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name one of the Seven Summits, the highest peak on each continent.",
+  "a": [
+   {
+    "n": [
+     "Mount Everest",
+     "Everest"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Kilimanjaro",
+     "Mount Kilimanjaro"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Denali",
+     "Mount McKinley"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Aconcagua"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Mont Blanc"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Elbrus",
+     "Mount Elbrus"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Vinson",
+     "Mount Vinson",
+     "Vinson Massif"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Puncak Jaya",
+     "Carstensz Pyramid"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Mount Kosciuszko",
+     "Kosciuszko"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Arts & Literature",
+  "q": "Name a book in the main Harry Potter series.",
+  "a": [
+   {
+    "n": [
+     "Harry Potter and the Philosopher's Stone",
+     "Philosopher's Stone",
+     "Sorcerer's Stone"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Chamber of Secrets",
+     "Harry Potter and the Chamber of Secrets"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Prisoner of Azkaban",
+     "Harry Potter and the Prisoner of Azkaban"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "Goblet of Fire",
+     "Harry Potter and the Goblet of Fire"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "Order of the Phoenix",
+     "Harry Potter and the Order of the Phoenix"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Half-Blood Prince",
+     "Harry Potter and the Half-Blood Prince"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Deathly Hallows",
+     "Harry Potter and the Deathly Hallows"
+    ],
+    "p": 5
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Science",
+  "q": "Name a chemical element whose symbol is a single letter.",
+  "a": [
+   {
+    "n": [
+     "hydrogen"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "oxygen"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "carbon"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "nitrogen"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "sulfur",
+     "sulphur"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "phosphorus"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "fluorine"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "potassium"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "iodine"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "uranium"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "boron"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "vanadium"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "yttrium"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "tungsten"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Maths",
+  "q": "Name a letter used in Roman numerals.",
+  "a": [
+   {
+    "n": [
+     "I"
+    ],
+    "p": 6
+   },
+   {
+    "n": [
+     "V"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "X"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "L"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "C"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "D"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "M"
+    ],
+    "p": 5
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Geography",
+  "q": "Name a country that uses the euro.",
+  "a": [
+   {
+    "n": [
+     "France"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Germany"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "Belgium"
+    ],
+    "p": 9
+   },
+   {
+    "n": [
+     "Netherlands",
+     "Holland"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Italy"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Spain"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "Portugal"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Austria"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "Ireland"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Greece"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Finland"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "Luxembourg"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "Slovakia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Slovenia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Estonia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Latvia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Lithuania"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Malta"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Cyprus"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Croatia"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Bulgaria"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Monaco"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "San Marino"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Vatican City",
+     "Vatican"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Andorra"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Montenegro"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "Kosovo"
+    ],
+    "p": 1
+   }
+  ]
+ },
+ {
+  "type": "list",
+  "lvl": 2,
+  "cat": "Sports",
+  "q": "Name a sport in the Summer Olympics.",
+  "a": [
+   {
+    "n": [
+     "athletics",
+     "track and field"
+    ],
+    "p": 8
+   },
+   {
+    "n": [
+     "swimming"
+    ],
+    "p": 10
+   },
+   {
+    "n": [
+     "gymnastics"
+    ],
+    "p": 7
+   },
+   {
+    "n": [
+     "football",
+     "soccer"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "basketball"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "cycling"
+    ],
+    "p": 5
+   },
+   {
+    "n": [
+     "tennis"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "boxing"
+    ],
+    "p": 4
+   },
+   {
+    "n": [
+     "rowing"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "sailing"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "fencing"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "judo"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "taekwondo"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "wrestling"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "weightlifting"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "archery"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "shooting"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "equestrian",
+     "horse riding"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "diving"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "volleyball"
+    ],
+    "p": 3
+   },
+   {
+    "n": [
+     "beach volleyball"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "handball"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "hockey",
+     "field hockey"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "table tennis",
+     "ping pong"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "badminton"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "canoeing",
+     "kayaking",
+     "canoe"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "triathlon"
+    ],
+    "p": 2
+   },
+   {
+    "n": [
+     "modern pentathlon",
+     "pentathlon"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "golf"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "rugby",
+     "rugby sevens"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "skateboarding"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "surfing"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "sport climbing",
+     "climbing"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "breaking",
+     "breakdancing"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "water polo"
+    ],
+    "p": 1
+   },
+   {
+    "n": [
+     "artistic swimming",
+     "synchronised swimming"
+    ],
+    "p": 1
+   }
+  ]
+ }
+]
