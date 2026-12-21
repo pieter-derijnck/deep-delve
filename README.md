@@ -33,10 +33,11 @@ Good to know about the free plan:
 
 ## Solo descent
 
+- Every question is a "name one…" question with dozens to hundreds of right answers (for example "Name a mammal", "Name a country that begins with S", "Name a famous painter"). Any valid answer counts, and the rarer it is, the more points you get.
 - You start with 3 torches. A wrong answer or a skip snuffs one out. No torches left = the end.
-- Every 6 right answers you reach a new layer: The Entrance, Mossy Tunnels, Crystal Caverns, Underground River, Lava Chambers, The Abyss. Deeper = harder questions. Each new layer gives you back a torch (max 3).
-- Points: difficulty × 100, +10% for every answer in your streak (max +100%). A hint halves the points.
-- About 1 in 5 questions is a **"name one…"** question (for example "Name a country in Africa"). Any valid answer counts, and rare answers pay up to 1.5× while the most obvious ones pay 0.6×.
+- Every 6 right answers you reach a new layer: The Entrance, Mossy Tunnels, Crystal Caverns, Underground River, Lava Chambers, The Abyss. Each new layer gives you back a torch (max 3).
+- Deeper layers ban the obvious: from the Crystal Caverns on, the most common answers stop counting (top 1, then 3, 5 and 8 in The Abyss). Giving a banned answer costs nothing, you just have to dig deeper.
+- Points: difficulty × 100 × rarity bonus (0.6× for the most obvious answer up to 1.5× for a rare one), +10% per answer in your streak (max +100%). A hint halves the points.
 - "Climb out" ends your descent and saves your depth.
 - Ranks by depth: Caveling, Cave Scout, Spelunker, Crystal Hunter, River Runner, Lava Tamer, Core Diver.
 
@@ -55,19 +56,13 @@ Good to know about the free plan:
 
 ## Autocorrect
 
-Capitals, accents, punctuation, spaces and leading "the/a/an" don't matter, and small typos are fixed (more typos allowed for longer words, swapped letters count as one). "Amsterdm" becomes "Amsterdam". Numbers and years must be exact, but "eight" and "8" both work. If you're just outside the limit you get "So close!" and one more try.
+Capitals, accents, punctuation, hyphens, spaces and a leading "the/a/an" don't matter. Plurals count ("wolves" = wolf, "cherries" = cherry), "St" = "Saint", and words like "river", "lake" or "mount" are optional ("the river thames" = Thames). For people, the surname is enough ("Picasso", "Obama", "van Gogh"), and for characters the first name works too ("Hermione"). Small typos are fixed, with more allowed for longer words ("Mississipi", "Kenedy"). If you're just outside the limit you get "So close!" and one more try.
 
 ## Adding your own questions
 
 Edit `questions.json` and restart the server. Stats of existing questions are kept.
 
-A normal question (`lvl` = difficulty 1 to 5, `a` = all accepted answers, the first is shown as the right answer):
-
-```json
-{"type": "single", "lvl": 3, "cat": "Geography", "q": "What is the capital of Chile?", "a": ["Santiago", "Santiago de Chile"]}
-```
-
-A "name one…" question (each answer has its spellings in `n` and a popularity guess `p` from 1 = rare to 10 = everyone says it):
+A "name one…" question (`lvl` = difficulty 1 to 4; each answer has its spellings in `n` and a popularity guess `p`, higher = more people say it):
 
 ```json
 {"type": "list", "lvl": 2, "cat": "Nature", "q": "Name a big cat.", "a": [
@@ -79,6 +74,6 @@ A "name one…" question (each answer has its spellings in `n` and a popularity 
 
 - `server.js` - web server, game rules, autocorrect, rarity and showdown rooms
 - `render.yaml` - settings for free hosting on Render
-- `questions.json` - 247 normal questions + 43 "name one…" questions
+- `questions.json` - 265 "name one…" questions with over 10,000 answers. Popularity starts from open English word-frequency data (wordfreq) and then learns from what players actually answer.
 - `public/` - the web page (HTML, CSS, JavaScript)
 - `deepdelve.db` - players, scores and answer stats when you run it on your own PC (created automatically; delete it to reset everything)

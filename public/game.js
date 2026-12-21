@@ -4,6 +4,7 @@ const $ = (id) => document.getElementById(id);
 let runId = null;
 let busy = false;
 let lastTorches = 3;
+let lastBanned = 0;
 
 async function api(path, body) {
   const res = await fetch(path, {
@@ -96,6 +97,7 @@ function renderState(s) {
     torches.append(t);
   }
   lastTorches = s.torches;
+  lastBanned = s.banned || 0;
 
   const pct = Math.min(100, (s.depth / 2000) * 100);
   $("depth-fill").style.height = pct + "%";
@@ -105,11 +107,12 @@ function renderState(s) {
 }
 
 function renderQuestion(q) {
-  $("q-cat").textContent = q.type === "list" ? `${q.category} · name one` : q.category;
-  $("q-diff").textContent = q.type === "list" ? "💎 rarer = more points" : "◆".repeat(q.difficulty) + "◇".repeat(5 - q.difficulty);
+  $("q-cat").textContent = q.category;
+  $("q-diff").textContent = "◆".repeat(q.difficulty) + "◇".repeat(4 - Math.min(q.difficulty, 4));
   $("q-text").textContent = q.question;
   const info = [];
-  if (q.type === "list") info.push(`${q.options} valid answers`);
+  if (q.type === "list") info.push(`${q.options} valid answers · rarer = more points`);
+  if (q.type === "list" && lastBanned) info.push(lastBanned === 1 ? "⛏ the most obvious answer doesn't count this deep" : `⛏ the ${lastBanned} most obvious answers don't count this deep`);
   if (q.pct_correct !== null) info.push(`${q.pct_correct}% of explorers got this right`);
   $("q-pct").textContent = info.join(" · ");
   $("hint").textContent = "";
@@ -149,8 +152,8 @@ async function submitSolo(skip) {
     panel.classList.remove("shake", "pulse");
     void panel.offsetWidth;
 
-    if (d.result === "close") {
-      feedback("feedback", [el("span", "close", "🤏 " + d.message)]);
+    if (d.result === "close" || d.result === "obvious") {
+      feedback("feedback", [el("span", "close", (d.result === "close" ? "🤏 " : "⛏ ") + d.message)]);
       panel.classList.add("shake");
       $("answer").select();
       return;

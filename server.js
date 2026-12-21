@@ -28,16 +28,17 @@ const QUESTIONS_PER_ZONE = 6;
 const ZONES = [
   { name: "The Entrance", levels: [1, 1, 2] },
   { name: "Mossy Tunnels", levels: [1, 2, 2] },
-  { name: "Crystal Caverns", levels: [2, 3, 3] },
-  { name: "Underground River", levels: [3, 3, 4] },
-  { name: "Lava Chambers", levels: [3, 4, 5] },
-  { name: "The Abyss", levels: [4, 5, 5] },
+  { name: "Crystal Caverns", levels: [2, 2, 3] },
+  { name: "Underground River", levels: [2, 3, 3] },
+  { name: "Lava Chambers", levels: [3, 3, 4] },
+  { name: "The Abyss", levels: [3, 4, 4] },
 ];
 const RANKS = [
   [0, "Caveling"], [60, "Cave Scout"], [180, "Spelunker"], [400, "Crystal Hunter"],
   [700, "River Runner"], [1100, "Lava Tamer"], [1600, "Core Diver"],
 ];
-const LIST_QUESTION_CHANCE = 0.2; // share of "name one..." questions in solo mode
+// Deeper layers ban the most obvious answers: in layer 3 the top 1 doesn't count, and so on.
+const OBVIOUS_BANNED = [0, 0, 1, 3, 5, 8];
 
 // Showdown (multiplayer)
 const SHOWDOWN_MAX_PLAYERS = 5;
@@ -228,6 +229,35 @@ function allowedTypos(target) {
   return 3;
 }
 
+const FILLER = new Set(["river", "lake", "mount", "mt", "mountains", "mountain", "sea", "ocean", "island", "isle", "city", "of", "and", "loch", "gulf", "bay", "desert", "range"]);
+
+/** Turns "wolves" into "wolf", "cherries" into "cherry", "boxes" into "box", "cats" into "cat". */
+function singular(word) {
+  if (word.length <= 3) return word;
+  if (/ies$/.test(word)) return word.slice(0, -3) + "y";
+  if (/(wolves|leaves|loaves|knives|halves|calves|shelves)$/.test(word)) return word.slice(0, -3) + (word.endsWith("knives") ? "fe" : "f");
+  if (/(oes|ses|xes|zes|ches|shes)$/.test(word)) return word.slice(0, -2);
+  if (/[^su]s$/.test(word)) return word.slice(0, -1);
+  return word;
+}
+
+/** All the ways we compare an answer: as typed, singular, without filler words, without spaces. */
+function forms(text) {
+  let n = normalize(text).replace(/\bsaint\b/g, "st").replace(/\bmount\b/g, "mt");
+  const words = n.split(" ").filter(Boolean);
+  const out = new Set([n]);
+  const sing = words.map(singular).join(" ");
+  out.add(sing);
+  const core = words.filter((w) => !FILLER.has(w));
+  if (core.length && core.length < words.length) {
+    out.add(core.join(" "));
+    out.add(core.map(singular).join(" "));
+  }
+  for (const f of [...out]) out.add(f.replace(/ /g, ""));
+  out.delete("");
+  return [...out];
+}
+
 /**
  * Checks a guess against groups of accepted aliases.
  * Returns { status: "correct" | "close" | "wrong", idx, corrected }.
@@ -237,31 +267,42 @@ function matchAnswer(guess, groups) {
   const g = normalize(guess);
   if (!g) return { status: "wrong", idx: -1, corrected: false };
   const gNum = asNumber(g);
+  const gForms = forms(guess);
   const flat = [];
-  groups.forEach((aliases, idx) => aliases.forEach((a) => flat.push({ idx, a: normalize(a) })));
+  groups.forEach((aliases, idx) => aliases.forEach((alias) => {
+    for (const f of forms(alias)) flat.push({ idx, a: f });
+  }));
 
-  // 1. exact matches first (no autocorrect needed)
+  // 1. exact matches first: case, accents, "the", plurals, spaces and hyphens don't matter
   for (const { idx, a } of flat) {
-    if (g === a || g.replace(/ /g, "") === a.replace(/ /g, "")) return { status: "correct", idx, corrected: false };
+    if (gForms.includes(a)) return { status: "correct", idx, corrected: false };
     const aNum = asNumber(a);
     if (aNum !== null && gNum !== null && Math.abs(aNum - gNum) < 1e-9) return { status: "correct", idx, corrected: false };
   }
-  // 2. typo tolerance: pick the closest alias
+  // 2. typo tolerance: pick the closest alias, more typos allowed for longer answers
+  const gFlat = singular(g.replace(/ /g, ""));
   let best = null;
   let close = null;
   for (const { idx, a } of flat) {
-    if (!a || asNumber(a) !== null) continue; // numbers must be exact
-    const dist = editDistance(g.replace(/ /g, ""), a.replace(/ /g, ""));
+    if (!a || a.includes(" ") || asNumber(a) !== null) continue; // compare space-free forms; numbers must be exact
+    const dist = editDistance(gFlat, a);
     const limit = allowedTypos(a);
-    if (dist <= limit && (a.length > 5 || g[0] === a[0])) {
+    if (dist <= limit && (a.length > 5 || gFlat[0] === a[0])) {
       if (!best || dist < best.dist) best = { idx, dist };
-    } else if (a.length >= 4 && g.length <= a.length + 14 && new RegExp(`\\b${a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(g)) {
-      if (!best) best = { idx, dist: 50 }; // "the city of paris"
     } else if (a.length >= 5 && dist <= limit + 1) {
       close = idx;
     }
   }
   if (best) return { status: "correct", idx: best.idx, corrected: true };
+  // 3. the answer inside a short phrase: "the city of paris", "a golden retriever dog"
+  const gWords = g.split(" ");
+  if (gWords.length > 1 && gWords.length <= 5) {
+    for (const { idx, a } of flat) {
+      if (a.length >= 4 && !a.includes(" ") && gWords.some((w) => w === a || singular(w) === a)) {
+        return { status: "correct", idx, corrected: true };
+      }
+    }
+  }
   if (close !== null) return { status: "close", idx: close, corrected: false };
   return { status: "wrong", idx: -1, corrected: false };
 }
@@ -342,21 +383,26 @@ async function pickSoloQuestion(run) {
   let asked = JSON.parse(run.asked);
   const zone = ZONES[zoneFor(run.correct)];
   const level = pick(zone.levels);
-  const wantList = Math.random() < LIST_QUESTION_CHANCE;
   const rows = [...QUESTIONS.values()];
   let fresh = rows.filter((r) => !asked.includes(r.id));
   if (!fresh.length) { asked = []; fresh = rows; } // seen them all: start over, play forever
-  let pool = fresh.filter((r) => (r.type === "list") === wantList);
-  if (!pool.length) pool = fresh;
+  const pool = fresh;
   let choice = null;
   for (let spread = 0; spread < 5 && !choice; spread++) {
-    const near = pool.filter((r) => r.type === "list" || Math.abs(r.difficulty - level) <= spread);
+    const near = pool.filter((r) => Math.abs(r.difficulty - level) <= spread);
     if (near.length) choice = pick(near);
   }
   asked.push(choice.id);
   await DB.run("UPDATE runs SET current_q=?, asked=?, hint_used=0, retry_used=0 WHERE id=?", choice.id, JSON.stringify(asked), run.id);
   await DB.run("UPDATE questions SET times_asked = times_asked + 1 WHERE id=?", choice.id);
   return questionPayload(await getQuestion(choice.id));
+}
+
+/** The answers that are too obvious for the layer you're in. */
+function bannedAnswers(shares, run) {
+  const n = OBVIOUS_BANNED[zoneFor(run.correct)] || 0;
+  const ranked = shares.map((s, idx) => ({ idx, share: s.share })).sort((a, b) => b.share - a.share);
+  return new Set(ranked.slice(0, n).map((r) => r.idx));
 }
 
 function runState(run) {
@@ -370,6 +416,7 @@ function runState(run) {
     streak: run.streak,
     zone: z,
     zone_name: ZONES[z].name,
+    banned: OBVIOUS_BANNED[z] || 0,
     zone_progress: z < ZONES.length - 1 ? run.correct % QUESTIONS_PER_ZONE : null,
     zone_size: QUESTIONS_PER_ZONE,
     rank: rankFor(run.depth),
@@ -414,6 +461,15 @@ async function apiAnswer(body, skip = false) {
   const result = { result: m.status, typed: guess, autocorrected: m.corrected };
   if (row.type === "list") {
     const shares = await answerShares(row);
+    const banned = bannedAnswers(shares, run);
+    if (m.status === "correct" && banned.has(m.idx)) {
+      return {
+        result: "obvious",
+        answer: shares[m.idx].answer,
+        message: `"${shares[m.idx].answer}" is too obvious this deep. ${banned.size === 1 ? "The most common answer doesn't" : `The ${banned.size} most common answers don't`} count down here. Dig deeper!`,
+        state: runState(run),
+      };
+    }
     if (m.status === "correct") {
       result.answer = shares[m.idx].answer;
       result.rarity = rarityPoints(shares, m.idx);
@@ -421,7 +477,7 @@ async function apiAnswer(body, skip = false) {
       await recordAnswer(row.id, m.idx);
     } else {
       const sorted = [...shares].sort((a, b) => b.share - a.share);
-      result.answer = sorted.slice(0, 3).map((s) => s.answer).join(", ");
+      result.answer = [...sorted.slice(0, 2), ...sorted.slice(-2)].map((s) => s.answer).join(", ");
     }
     result.list_size = shares.length;
   } else {
@@ -483,7 +539,11 @@ async function apiHint(body) {
   const row = await getQuestion(run.current_q);
   await DB.run("UPDATE runs SET hint_used=1 WHERE id=?", run.id);
   let ans = answerGroups(row)[0][0];
-  if (row.type === "list") ans = pick(await answerShares(row)).answer;
+  if (row.type === "list") {
+    const shares = await answerShares(row);
+    const banned = bannedAnswers(shares, run);
+    ans = pick(shares.filter((_, i) => !banned.has(i))).answer;
+  }
   const masked = [...ans].map((c, i) => (i === 0 || !/[\p{L}\p{N}]/u.test(c) ? c : "_")).join("");
   return { hint: ans.length < 20 ? [...masked].join(" ") : masked };
 }
@@ -496,7 +556,7 @@ async function apiLeaderboard() {
     showdowns_played, showdowns_won FROM players WHERE games_played > 0 OR showdowns_played > 0
     ORDER BY best_depth DESC, showdowns_won DESC LIMIT 15`);
   const hardest = await DB.all(`SELECT question, times_asked, times_correct FROM questions
-    WHERE times_asked >= 4 AND active=1 AND type='single'
+    WHERE times_asked >= 4 AND active=1
     ORDER BY CAST(times_correct AS REAL)/times_asked ASC LIMIT 5`);
   return {
     runs: runs.map((r) => ({ ...r, rank: rankFor(r.depth) })),
