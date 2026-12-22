@@ -25,14 +25,16 @@ const PORT = Number(process.env.PORT || 8000);
 
 const MAX_TORCHES = 3;
 const QUESTIONS_PER_ZONE = 6;
+// seconds: time to find a valid answer. When it runs out (or you give up) a torch goes out.
 const ZONES = [
-  { name: "The Entrance", levels: [1, 1, 2] },
-  { name: "Mossy Tunnels", levels: [1, 2, 2] },
-  { name: "Crystal Caverns", levels: [2, 2, 3] },
-  { name: "Underground River", levels: [2, 3, 3] },
-  { name: "Lava Chambers", levels: [3, 3, 4] },
-  { name: "The Abyss", levels: [3, 4, 4] },
+  { name: "The Entrance", levels: [1, 1, 2], seconds: 45 },
+  { name: "Mossy Tunnels", levels: [1, 2, 2], seconds: 40 },
+  { name: "Crystal Caverns", levels: [2, 2, 3], seconds: 35 },
+  { name: "Underground River", levels: [2, 3, 3, 4], seconds: 35 },
+  { name: "Lava Chambers", levels: [3, 3, 4, 5], seconds: 30 },
+  { name: "The Abyss", levels: [3, 4, 4, 5], seconds: 30 },
 ];
+const TIME_GRACE_MS = 3000; // network slack before the server calls time
 const RANKS = [
   [0, "Caveling"], [60, "Cave Scout"], [180, "Spelunker"], [400, "Crystal Hunter"],
   [700, "River Runner"], [1100, "Lava Tamer"], [1600, "Core Diver"],
@@ -110,7 +112,8 @@ const SCHEMA = `
     asked TEXT NOT NULL DEFAULT '[]',
     current_q TEXT,
     hint_used INTEGER NOT NULL DEFAULT 0,
-    retry_used INTEGER NOT NULL DEFAULT 0
+    retry_used INTEGER NOT NULL DEFAULT 0,
+    q_started INTEGER
   );
   CREATE TABLE IF NOT EXISTS showdowns (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -242,7 +245,17 @@ function singular(word) {
 }
 
 /** All the ways we compare an answer: as typed, singular, without filler words, without spaces. */
+const formCache = new Map();
 function forms(text) {
+  let hit = formCache.get(text);
+  if (!hit) {
+    hit = computeForms(text);
+    if (formCache.size > 200_000) formCache.clear();
+    formCache.set(text, hit);
+  }
+  return hit;
+}
+function computeForms(text) {
   let n = normalize(text).replace(/\bsaint\b/g, "st").replace(/\bmount\b/g, "mt");
   const words = n.split(" ").filter(Boolean);
   const out = new Set([n]);
@@ -260,12 +273,17 @@ function forms(text) {
 
 /**
  * Checks a guess against groups of accepted aliases.
- * Returns { status: "correct" | "close" | "wrong", idx, corrected }.
- * idx is the index of the matched group (which answer they gave).
+ * Returns { status, idx, corrected, suggestions }:
+ *  - status "correct" + corrected false: an exact match (case, accents, "the", plurals don't matter)
+ *  - status "correct" + corrected true: a typo or a longer phrase we recognised
+ *  - status "close": nearly a match
+ *  - status "wrong": not on the list
+ * suggestions: up to 3 group indexes it could be, best first (for "Did you mean ...?").
  */
 function matchAnswer(guess, groups) {
   const g = normalize(guess);
-  if (!g) return { status: "wrong", idx: -1, corrected: false };
+  const none = { status: "wrong", idx: -1, corrected: false, suggestions: [] };
+  if (!g) return none;
   const gNum = asNumber(g);
   const gForms = forms(guess);
   const flat = [];
@@ -273,38 +291,47 @@ function matchAnswer(guess, groups) {
     for (const f of forms(alias)) flat.push({ idx, a: f });
   }));
 
-  // 1. exact matches first: case, accents, "the", plurals, spaces and hyphens don't matter
+  // 1. exact matches first
   for (const { idx, a } of flat) {
-    if (gForms.includes(a)) return { status: "correct", idx, corrected: false };
+    if (gForms.includes(a)) return { status: "correct", idx, corrected: false, suggestions: [idx] };
     const aNum = asNumber(a);
-    if (aNum !== null && gNum !== null && Math.abs(aNum - gNum) < 1e-9) return { status: "correct", idx, corrected: false };
+    if (aNum !== null && gNum !== null && Math.abs(aNum - gNum) < 1e-9) return { status: "correct", idx, corrected: false, suggestions: [idx] };
   }
-  // 2. typo tolerance: pick the closest alias, more typos allowed for longer answers
+  // 2. typo tolerance: more typos allowed for longer answers
   const gFlat = singular(g.replace(/ /g, ""));
-  let best = null;
-  let close = null;
+  const near = new Map(); // idx -> { dist, ok }
   for (const { idx, a } of flat) {
     if (!a || a.includes(" ") || asNumber(a) !== null) continue; // compare space-free forms; numbers must be exact
+    if (Math.abs(a.length - gFlat.length) > 4) continue;
     const dist = editDistance(gFlat, a);
     const limit = allowedTypos(a);
-    if (dist <= limit && (a.length > 5 || gFlat[0] === a[0])) {
-      if (!best || dist < best.dist) best = { idx, dist };
-    } else if (a.length >= 5 && dist <= limit + 1) {
-      close = idx;
-    }
+    const ok = dist <= limit && (a.length > 5 || gFlat[0] === a[0]);
+    const close = !ok && a.length >= 5 && dist <= limit + 1;
+    if (!ok && !close) continue;
+    const score = dist + (ok ? 0 : 0.5);
+    const prev = near.get(idx);
+    if (!prev || score < prev.score) near.set(idx, { score, ok });
   }
-  if (best) return { status: "correct", idx: best.idx, corrected: true };
+  const ranked = [...near.entries()].sort((x, y) => x[1].score - y[1].score);
+  const best = ranked.find(([, v]) => v.ok);
+  const suggestions = ranked.slice(0, 3).map(([idx]) => idx);
+  if (best) return { status: "correct", idx: best[0], corrected: true, suggestions };
   // 3. the answer inside a short phrase: "the city of paris", "a golden retriever dog"
   const gWords = g.split(" ");
   if (gWords.length > 1 && gWords.length <= 5) {
     for (const { idx, a } of flat) {
       if (a.length >= 4 && !a.includes(" ") && gWords.some((w) => w === a || singular(w) === a)) {
-        return { status: "correct", idx, corrected: true };
+        return { status: "correct", idx, corrected: true, suggestions: [idx, ...suggestions.filter((i) => i !== idx)].slice(0, 3) };
       }
     }
   }
-  if (close !== null) return { status: "close", idx: close, corrected: false };
-  return { status: "wrong", idx: -1, corrected: false };
+  if (suggestions.length) return { status: "close", idx: suggestions[0], corrected: false, suggestions };
+  return none;
+}
+
+/** The names we show in a "Did you mean ...?" pop-up. */
+function suggestionNames(groups, m) {
+  return [...new Set(m.suggestions.map((i) => groups[i][0]))];
 }
 
 // --------------------------------------------------------------------------
@@ -393,7 +420,7 @@ async function pickSoloQuestion(run) {
     if (near.length) choice = pick(near);
   }
   asked.push(choice.id);
-  await DB.run("UPDATE runs SET current_q=?, asked=?, hint_used=0, retry_used=0 WHERE id=?", choice.id, JSON.stringify(asked), run.id);
+  await DB.run("UPDATE runs SET current_q=?, asked=?, hint_used=0, retry_used=0, q_started=? WHERE id=?", choice.id, JSON.stringify(asked), now(), run.id);
   await DB.run("UPDATE questions SET times_asked = times_asked + 1 WHERE id=?", choice.id);
   return questionPayload(await getQuestion(choice.id));
 }
@@ -416,6 +443,8 @@ function runState(run) {
     streak: run.streak,
     zone: z,
     zone_name: ZONES[z].name,
+    time_limit: ZONES[z].seconds,
+    time_left: run.q_started ? Math.max(0, Math.ceil((run.q_started + ZONES[z].seconds * 1000 - now()) / 1000)) : ZONES[z].seconds,
     banned: OBVIOUS_BANNED[z] || 0,
     zone_progress: z < ZONES.length - 1 ? run.correct % QUESTIONS_PER_ZONE : null,
     zone_size: QUESTIONS_PER_ZONE,
@@ -444,21 +473,36 @@ async function apiStart(body) {
   return { run_id: id, player: player.name, best_depth: player.best_depth, state: runState(await getRun(id)), question };
 }
 
+/**
+ * Solo answer. Only answers on the list can be locked in:
+ *  - exact match: locked in
+ *  - typo or near miss: { result: "suggest", suggestions } so the player can pick "Did you mean ...?"
+ *  - not on the list: { result: "invalid" }, try again (no torch lost)
+ * A torch only goes out when time runs out or the player gives up (skip).
+ */
 async function apiAnswer(body, skip = false) {
   let run = await getRun(body.run_id);
   if (!run.alive || !run.current_q) throw new ApiError(400, "This game is already over.");
   const row = await getQuestion(run.current_q);
   const groups = answerGroups(row);
   const guess = String(body.answer || "").slice(0, 120);
-  let m = skip ? { status: "wrong", idx: -1, corrected: false } : matchAnswer(guess, groups);
+  const zone = ZONES[zoneFor(run.correct)];
+  const timedOut = run.q_started && now() > run.q_started + zone.seconds * 1000 + TIME_GRACE_MS;
+  let m = { status: "wrong", idx: -1, corrected: false, suggestions: [] };
 
-  if (m.status === "close" && !run.retry_used) {
-    await DB.run("UPDATE runs SET retry_used=1 WHERE id=?", run.id);
-    return { result: "close", message: "So close! Check your spelling and try again.", state: runState(run) };
+  if (!skip && !timedOut) {
+    m = matchAnswer(guess, groups);
+    if (m.status !== "correct" || m.corrected) {
+      const suggestions = suggestionNames(groups, m);
+      if (suggestions.length) {
+        return { result: "suggest", typed: guess, suggestions, state: runState(run) };
+      }
+      return { result: "invalid", typed: guess, message: `"${guess.trim()}" isn't on the list. Try another answer!`, state: runState(run) };
+    }
   }
-  if (m.status === "close") m = { status: "wrong", idx: -1, corrected: false };
+  const reason = skip ? (body.timeout ? "timeout" : "skip") : timedOut ? "timeout" : null;
 
-  const result = { result: m.status, typed: guess, autocorrected: m.corrected };
+  const result = { result: m.status, typed: guess, reason };
   if (row.type === "list") {
     const shares = await answerShares(row);
     const banned = bannedAnswers(shares, run);
@@ -638,7 +682,7 @@ async function startRound(room) {
   room.status = "question";
   room.deadline = now() + SHOWDOWN_ANSWER_SECONDS * 1000;
   room.reveal = null;
-  for (const p of room.players) { p.answer = null; p.match = null; p.retried = false; }
+  for (const p of room.players) { p.answer = null; p.match = null; }
   await DB.run("UPDATE questions SET times_asked = times_asked + 1 WHERE id=?", room.questions[room.round - 1]);
 }
 
@@ -666,13 +710,16 @@ async function apiShowdownAnswer(body) {
   if (me.answer !== null) throw new ApiError(400, "You already answered.");
   const row = QUESTIONS.get(room.questions[room.round - 1]);
   const guess = String(body.answer || "").slice(0, 120);
-  const m = matchAnswer(guess, answerGroups(row));
-  if (m.status === "close" && !me.retried) {
-    me.retried = true;
-    return { result: "close", message: "So close! Check your spelling and try again." };
+  const groups = answerGroups(row);
+  const m = matchAnswer(guess, groups);
+  // Only answers on the list can be locked in. Typos get a "Did you mean ...?" first.
+  if (m.status !== "correct" || m.corrected) {
+    const suggestions = suggestionNames(groups, m);
+    if (suggestions.length) return { result: "suggest", typed: guess, suggestions };
+    return { result: "invalid", typed: guess, message: `"${guess.trim()}" isn't on the list. Try another answer!` };
   }
   me.answer = guess;
-  me.match = m.status === "correct" ? m : null;
+  me.match = m;
   await advance(room);
   return { result: "locked" };
 }
@@ -703,7 +750,7 @@ async function revealRound(room) {
     p.score += points;
     return {
       name: p.name, typed: p.answer, answer: shares[p.match.idx].answer, points, unique,
-      said_by: Math.round(100 * shares[p.match.idx].share), autocorrected: p.match.corrected,
+      said_by: Math.round(100 * shares[p.match.idx].share),
     };
   });
   for (const p of room.players) {
@@ -879,6 +926,8 @@ async function main() {
   console.log("\n  DEEP DELVE - how deep can your knowledge take you?");
   console.log(process.env.TURSO_DATABASE_URL ? "  Database: Turso (online)" : `  Database: ${DB_PATH}`);
   await client.executeMultiple(SCHEMA);
+  // older databases: add columns that came later
+  try { await client.execute("ALTER TABLE runs ADD COLUMN q_started INTEGER"); } catch { /* already there */ }
   await syncQuestions();
   server.listen(PORT, "0.0.0.0", () => {
     console.log(`\n  Play yourself:        http://localhost:${PORT}`);

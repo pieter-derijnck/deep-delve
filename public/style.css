@@ -247,3 +247,28 @@ select {
 .podium li:first-child { background: linear-gradient(90deg, rgba(255,207,112,.35), rgba(0,0,0,.2)); font-size: 28px; }
 @media (max-width: 640px) { .modes { grid-template-columns: 1fr; } .sd-code .code { font-size: 44px; } }
 .start-panel > input { width: 100%; }
+
+/* ---------- Solo timer ---------- */
+.solo-timer { display: flex; align-items: center; gap: 12px; }
+.solo-timer .timer { flex: 1; margin: 4px 0 10px; }
+.solo-timer span { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
+.solo-timer.low span { color: var(--bad); font-weight: 700; }
+.solo-timer.low .timer div { background: var(--bad); }
+
+/* ---------- "Did you mean ...?" pop-up ---------- */
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 20;
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+}
+.modal-backdrop[hidden] { display: none; }
+.modal {
+  background: var(--rock); border: 2px solid var(--glow); border-radius: 18px;
+  padding: 24px 26px; width: min(440px, 100%); text-align: center;
+  box-shadow: 0 0 60px -10px var(--glow); animation: pop .18s ease-out;
+}
+@keyframes pop { from { transform: scale(.92); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.modal h2 { margin: 6px 0 16px; color: var(--accent); }
+.modal-typed { color: var(--muted); }
+.modal-typed b { color: var(--text); }
+.suggest-options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+.suggest-options .btn { width: 100%; font-size: 20px; }

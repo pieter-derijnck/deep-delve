@@ -44,6 +44,38 @@ function playerName() {
   return name;
 }
 
+/* ================= "Did you mean ...?" pop-up ================= */
+
+let suggestResolve = null;
+
+/** Shows the pop-up. Resolves with the chosen answer, or null for "No, let me change it". */
+function askSuggestion(typed, suggestions) {
+  closeSuggestion(null);
+  $("suggest-typed").textContent = typed;
+  const box = $("suggest-options");
+  box.replaceChildren();
+  suggestions.forEach((name, i) => {
+    const b = el("button", i === 0 ? "btn primary" : "btn", name);
+    b.type = "button";
+    b.addEventListener("click", () => closeSuggestion(name));
+    box.append(b);
+  });
+  $("suggest").hidden = false;
+  box.firstChild.focus();
+  return new Promise((resolve) => { suggestResolve = resolve; });
+}
+
+function closeSuggestion(value) {
+  $("suggest").hidden = true;
+  const r = suggestResolve;
+  suggestResolve = null;
+  if (r) r(value);
+}
+
+$("suggest-no").addEventListener("click", () => closeSuggestion(null));
+$("suggest").addEventListener("click", (e) => { if (e.target === $("suggest")) closeSuggestion(null); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && suggestResolve) closeSuggestion(null); });
+
 /* ================= Leaderboard ================= */
 
 async function loadBoard() {
@@ -104,6 +136,36 @@ function renderState(s) {
   $("climber").style.top = pct + "%";
   const zp = s.zone_progress === null ? 100 : (100 * s.zone_progress) / s.zone_size;
   $("zone-bar").style.width = zp + "%";
+  timeLimit = s.time_limit || 45;
+}
+
+/* Solo timer: when it runs out a torch goes out. The server checks the time too. */
+let timeLimit = 45;
+let soloDeadline = 0;
+let soloTick = null;
+
+function startSoloTimer(seconds) {
+  soloDeadline = Date.now() + seconds * 1000;
+  clearInterval(soloTick);
+  soloTick = setInterval(updateSoloTimer, 250);
+  updateSoloTimer();
+}
+
+function stopSoloTimer() {
+  clearInterval(soloTick);
+  soloTick = null;
+}
+
+function updateSoloTimer() {
+  const left = Math.max(0, (soloDeadline - Date.now()) / 1000);
+  $("solo-time").textContent = `${Math.ceil(left)}s`;
+  $("solo-timer").style.width = `${(100 * left) / timeLimit}%`;
+  document.querySelector(".solo-timer").classList.toggle("low", left <= 10);
+  if (left <= 0 && runId) {
+    stopSoloTimer();
+    closeSuggestion(null);
+    submitSolo(true, true);
+  }
 }
 
 function renderQuestion(q) {
@@ -122,6 +184,11 @@ function renderQuestion(q) {
   a.focus();
 }
 
+function soloQuestion(q, state) {
+  renderQuestion(q);
+  startSoloTimer(state.time_left ?? state.time_limit ?? 45);
+}
+
 function feedback(target, parts) {
   $(target).replaceChildren(...parts);
 }
@@ -135,46 +202,51 @@ async function startSolo() {
     feedback("feedback", []);
     show("game");
     renderState(d.state);
-    renderQuestion(d.question);
+    soloQuestion(d.question, d.state);
   } catch (e) {
     $("start-error").textContent = e.message;
   }
 }
 
-async function submitSolo(skip) {
-  if (busy || !runId) return;
-  const answer = $("answer").value;
+async function submitSolo(skip, timeout = false, chosen = null) {
+  if ((busy && !timeout) || !runId) return;
+  const answer = chosen ?? $("answer").value;
   if (!skip && !answer.trim()) return $("answer").focus();
+  if (timeout) await waitIdle();
   busy = true;
+  let retry = null;
   try {
-    const d = await api(skip ? "/api/skip" : "/api/answer", { run_id: runId, answer });
+    const d = await api(skip ? "/api/skip" : "/api/answer", { run_id: runId, answer, timeout });
     const panel = document.querySelector(".question-panel");
     panel.classList.remove("shake", "pulse");
     void panel.offsetWidth;
 
-    if (d.result === "close" || d.result === "obvious") {
-      feedback("feedback", [el("span", "close", (d.result === "close" ? "🤏 " : "⛏ ") + d.message)]);
+    if (d.result === "suggest") {
+      busy = false;
+      const pick = await askSuggestion(d.typed, d.suggestions);
+      if (pick && runId) retry = pick;
+      else { feedback("feedback", []); $("answer").select(); }
+      return;
+    }
+    if (d.result === "invalid" || d.result === "obvious") {
+      feedback("feedback", [el("span", "close", (d.result === "invalid" ? "✘ " : "⛏ ") + d.message)]);
       panel.classList.add("shake");
       $("answer").select();
       return;
     }
 
+    stopSoloTimer();
     if (d.result === "correct") {
-      const parts = [el("span", "good", `✔ Correct! +${d.points} 💎  ·  ${d.meters} m deeper`)];
+      const parts = [el("span", "good", `✔ ${d.answer}! +${d.points} 💎  ·  ${d.meters} m deeper`)];
       if (d.rarity !== undefined) {
-        parts.push(el("span", "fix", `"${d.answer}" is said by about ${d.said_by}% of explorers · rarity ${d.rarity}/100`));
-      }
-      if (d.autocorrected) {
-        const fix = el("span", "fix");
-        fix.append("Autocorrect: ", el("s", "", d.typed), " → ", el("b", "", d.answer));
-        parts.push(fix);
+        parts.push(el("span", "fix", `Said by about ${d.said_by}% of explorers · rarity ${d.rarity}/100`));
       }
       feedback("feedback", parts);
       panel.classList.add("pulse");
     } else {
       const fix = el("span", "fix");
-      fix.append(d.list_size ? "Valid answers included: " : "The right answer was: ", el("b", "", d.answer));
-      feedback("feedback", [el("span", "bad", skip ? "⏭ Skipped." : "✘ Wrong."), fix]);
+      fix.append("Valid answers included: ", el("b", "", d.answer));
+      feedback("feedback", [el("span", "bad", d.reason === "timeout" ? "⏰ Time's up! A torch goes out." : "🏳 You gave up. A torch goes out."), fix]);
       panel.classList.add("shake");
     }
 
@@ -182,12 +254,18 @@ async function submitSolo(skip) {
 
     renderState(d.state);
     if (d.game_over) setTimeout(() => gameOver(d), 1600);
-    else renderQuestion(d.question);
+    else soloQuestion(d.question, d.state);
   } catch (e) {
     feedback("feedback", [el("span", "bad", e.message)]);
   } finally {
     busy = false;
+    if (retry) submitSolo(false, false, retry);
   }
+}
+
+/** Waits for a request in flight to finish (used when the timer runs out mid-answer). */
+async function waitIdle() {
+  for (let i = 0; i < 40 && busy; i++) await new Promise((r) => setTimeout(r, 100));
 }
 
 async function hint() {
@@ -206,6 +284,7 @@ async function quitSolo() {
   if (!runId || busy) return;
   try {
     const d = await api("/api/quit", { run_id: runId });
+    stopSoloTimer();
     gameOver(d, true);
   } catch (e) {
     feedback("feedback", [el("span", "bad", e.message)]);
@@ -310,6 +389,7 @@ function sdSection(name) {
 
 function renderShowdown(s) {
   sdLast = s;
+  if ((s.status !== "question" || s.answered) && suggestResolve && sdAsking) closeSuggestion(null);
   if (s.status === "lobby") {
     sdSection("lobby");
     $("sd-code").textContent = s.code;
@@ -364,10 +444,9 @@ function renderShowdown(s) {
       if (x.answer) {
         ans.append(el("span", "", x.answer));
         if (x.unique) ans.append(el("span", "tag", "only you!"));
-        ans.append(el("span", "typed", `said by ~${x.said_by}% of players${x.autocorrected ? ` · you typed "${x.typed}"` : ""}`));
+        ans.append(el("span", "typed", `said by ~${x.said_by}% of players`));
       } else {
-        ans.append(el("span", "bad", x.typed ? "✘ not valid" : "– no answer"));
-        if (x.typed) ans.append(el("span", "typed", `"${x.typed}"`));
+        ans.append(el("span", "bad", "– no valid answer in time"));
       }
       tr.append(who, ans, el("td", "pts", `+${x.points}`));
       rows.append(tr);
@@ -407,15 +486,25 @@ async function sdAction(path) {
   }
 }
 
-async function sdSubmit() {
+let sdAsking = false;
+
+async function sdSubmit(chosen = null) {
   if (!sd || busy) return;
-  const answer = $("sd-answer").value;
+  const answer = chosen ?? $("sd-answer").value;
   if (!answer.trim()) return;
   busy = true;
+  let retry = null;
   try {
     const d = await api("/api/showdown/answer", { code: sd.code, token: sd.token, answer });
-    if (d.result === "close") {
-      feedback("sd-feedback", [el("span", "close", "🤏 " + d.message)]);
+    if (d.result === "suggest") {
+      busy = false;
+      sdAsking = true;
+      const pick = await askSuggestion(d.typed, d.suggestions);
+      sdAsking = false;
+      if (pick && sd) retry = pick;
+      else { feedback("sd-feedback", []); $("sd-answer").select(); }
+    } else if (d.result === "invalid") {
+      feedback("sd-feedback", [el("span", "close", "✘ " + d.message)]);
       $("sd-answer").select();
     } else {
       $("sd-answer").disabled = true;
@@ -426,6 +515,7 @@ async function sdSubmit() {
     feedback("sd-feedback", [el("span", "bad", e.message)]);
   } finally {
     busy = false;
+    if (retry) sdSubmit(retry);
   }
 }
 
@@ -438,8 +528,9 @@ $("btn-join").addEventListener("click", joinShowdown);
 $("join-code").addEventListener("keydown", (e) => { if (e.key === "Enter") joinShowdown(); });
 $("name").addEventListener("keydown", (e) => { if (e.key === "Enter") startSolo(); });
 
-$("answer-form").addEventListener("submit", (e) => { e.preventDefault(); submitSolo(false); });
+$("answer-form").addEventListener("submit", (e) => { e.preventDefault(); if (!suggestResolve) submitSolo(false); });
 $("btn-skip").addEventListener("click", () => submitSolo(true));
+
 $("btn-hint").addEventListener("click", hint);
 $("btn-quit").addEventListener("click", quitSolo);
 $("btn-again").addEventListener("click", startSolo);

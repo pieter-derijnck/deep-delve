@@ -18,7 +18,7 @@
   <header class="title">
     <div class="title-sub">How deep can your knowledge take you?</div>
     <h1>DEEP DELVE</h1>
-    <p class="tagline">Every right answer takes you deeper. Every mistake snuffs out a torch.</p>
+    <p class="tagline">Every right answer takes you deeper. Run out of time and a torch goes out.</p>
   </header>
 
   <section class="panel start-panel">
@@ -46,9 +46,9 @@
     <p id="start-error" class="error"></p>
     <ul class="rules">
       <li>💎 Every question has dozens or hundreds of right answers. The rarer yours, the more it's worth.</li>
-      <li>🔥 You start with 3 torches. A wrong answer or a skip costs one.</li>
+      <li>🔥 You start with 3 torches. Run out of time or give up and one goes out.</li>
       <li>⛏ Every 6 right answers you reach a deeper layer and find oil for an extra torch. Deep down, the most obvious answers stop counting.</li>
-      <li>✏️ Typos are autocorrected. Almost right? You get one more try.</li>
+      <li>✏️ Only answers on the list can be locked in. Made a typo? We'll ask "Did you mean …?" first.</li>
     </ul>
   </section>
 
@@ -87,6 +87,7 @@
         <span class="q-cat" id="q-cat">Category</span>
         <span class="q-diff" id="q-diff" title="Difficulty"></span>
       </div>
+      <div class="solo-timer"><div class="timer"><div id="solo-timer"></div></div><span id="solo-time">45s</span></div>
       <h2 class="q-text" id="q-text">…</h2>
       <div class="q-pct" id="q-pct"></div>
 
@@ -96,7 +97,7 @@
       </form>
       <div class="actions">
         <button id="btn-hint" class="btn ghost" type="button">💡 Hint <small>(half points)</small></button>
-        <button id="btn-skip" class="btn ghost" type="button">⏭ Skip <small>(−1 torch)</small></button>
+        <button id="btn-skip" class="btn ghost" type="button">🏳 Give up <small>(−1 torch)</small></button>
         <button id="btn-quit" class="btn ghost" type="button">⬆ Climb out</button>
       </div>
       <div id="hint" class="hint"></div>
@@ -176,6 +177,15 @@
     </div>
   </section>
 </main>
+
+<div id="suggest" class="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="suggest-title">
+    <div class="modal-typed">You typed: <b id="suggest-typed"></b></div>
+    <h2 id="suggest-title">Did you mean…</h2>
+    <div id="suggest-options" class="suggest-options"></div>
+    <button id="suggest-no" class="btn ghost" type="button">No, let me change it</button>
+  </div>
+</div>
 
 <div id="toast" class="toast"></div>
 <script src="/game.js"></script>
